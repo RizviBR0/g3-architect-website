@@ -1,0 +1,506 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --primary-color: #ff900e;
+  --secondary-color: #fff4e7;
+  --white-color: #ffffff;
+  --dark-01: #131313;
+  --dark-02: #424242;
+  --dark-03: #727272;
+  --section-bottom-margin: 8.12rem;
+  --section-horizontal-padding: 15rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+}
+
+/* shared styles */
+.flex {
+  display: flex;
+}
+
+.grid {
+  display: grid;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.items-center {
+  align-items: center;
+}
+
+button {
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.5rem;
+  background: var(--primary-color);
+  color: var(--white-color);
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+
+h1,
+h2 {
+  color: var(--dark-01);
+  leading-trim: both;
+  text-edge: cap;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+h2 {
+  font-size: 2.8125rem;
+}
+
+/* this one is for footer text */
+h4,
+h5 {
+  color: var(--dark-02);
+  text-align: center;
+  leading-trim: both;
+  text-edge: cap;
+  font-style: normal;
+  line-height: normal;
+}
+
+h4 {
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+/* this one is for nav item */
+h5 {
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+p {
+  color: var(--dark-03);
+  leading-trim: both;
+  text-edge: cap;
+  font-family: "Work Sans";
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.625rem;
+  max-width: 54.25rem;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  padding: 0 15rem;
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+/* header styling */
+header {
+  background-color: var(--secondary-color);
+}
+
+/* navbar styling */
+.navbar {
+  padding-top: 3rem;
+}
+
+.nav-links {
+  gap: 4.5rem;
+}
+
+/* hero section styling */
+.hero-container {
+  padding-top: 6.38rem;
+  padding-bottom: 2.81rem;
+}
+
+.hero-content {
+  text-align: center;
+  margin-bottom: 3.12rem;
+}
+
+.hero-banner {
+  width: 100%;
+}
+
+.hero-content div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* features section styling */
+.features-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 4.5rem;
+  justify-items: center;
+  align-items: center;
+  margin-top: 5.31rem;
+  margin-bottom: var(--section-bottom-margin);
+}
+
+.img-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 1.5rem;
+}
+
+.team-img {
+  width: 100%;
+}
+
+.features-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+}
+
+/* love and enjoy section styling */
+.love-enjoy-container {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 10.25rem;
+  margin-bottom: var(--section-bottom-margin);
+}
+
+.love-enjoy-container .left-div {
+  display: flex;
+  flex-direction: column;
+  gap: 1.88rem;
+  max-width: 36.62rem;
+  flex: 1;
+}
+
+.love-enjoy-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.love-enjoy-heading {
+  padding: 0.75rem 1.62rem;
+  border-left: 5px solid var(--primary-color);
+}
+.love-enjoy-heading h2 {
+  max-width: 29.25rem;
+}
+
+.feature-card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.feature-card {
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.06);
+  display: flex;
+  padding: 1.875rem 2rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.625rem;
+  align-self: stretch;
+}
+
+.card-head {
+  font-weight: 600;
+}
+
+.card-desc {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.love-enjoy-container .right-div {
+  position: relative;
+  margin-bottom: 4.8rem;
+  flex: 1;
+}
+
+.architect-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.architect-badge {
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5625rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 2.5rem;
+  padding: 2rem 1rem;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border-radius: 0.5rem;
+  position: absolute;
+  bottom: -77px;
+  left: -92px;
+}
+
+.architect-badge span {
+  font-size: 4.0625rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 4.375rem;
+}
+
+/* some fact section styling */
+.some-facts-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4.5rem;
+  margin-bottom: var(--section-bottom-margin);
+}
+
+.some-fact-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 33.5625rem;
+}
+
+.fact-card-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.fact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2.5rem 2rem 3rem 2rem;
+  border: 1px solid var(--primary-color);
+  border-radius: 0.5rem;
+}
+
+/* sponsors section styling */
+.sponsor-container {
+  margin-bottom: var(--section-bottom-margin);
+}
+
+.sponsor-content {
+  text-align: center;
+  max-width: 33.5625rem;
+  margin: 0 auto;
+  margin-bottom: 3rem;
+}
+
+.sponsor-content h2 {
+  margin-bottom: 1rem;
+}
+
+.sponsor-img-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sponsor-img-container img {
+  max-width: 10rem;
+  aspect-ratio: auto 1 / 1;
+  object-fit: contain;
+  mix-blend-mode: color-burn;
+  filter: grayscale(100%);
+  transition: all 0.3s ease-in-out;
+}
+
+.sponsor-img-container img:hover {
+  mix-blend-mode: normal;
+  filter: grayscale(0%);
+  scale: 1.1;
+  transform: rotate(2.5deg);
+}
+
+/* footer section styling */
+.footer-container {
+  margin-bottom: var(--section-bottom-margin);
+}
+
+.footer-container h4 {
+  border-radius: 0.5rem;
+  padding: 2rem;
+  background-color: var(--secondary-color);
+}
+
+/* for screen sizes 992px and below */
+@media screen and (max-width: 992px) {
+  .container {
+    padding: 0 4rem;
+  }
+
+  .navbar {
+    padding-top: 1.6rem;
+  }
+
+  .hero-container {
+    padding-bottom: 2.81rem;
+  }
+
+  .hero-content div {
+    padding-top: 3.5rem;
+  }
+
+  .hero-content p {
+    max-width: 80%;
+  }
+
+  .love-enjoy-container,
+  .sponsor-img-container,
+  .features-container {
+    flex-direction: column;
+  }
+
+  .features-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .features-content p {
+    max-width: 80%;
+  }
+
+  .love-enjoy-container {
+    gap: 5rem;
+  }
+
+  .love-enjoy-container .left-div {
+    gap: 1rem;
+    max-width: 100%;
+  }
+
+  .love-enjoy-container .right-div {
+    margin-bottom: 4.8rem;
+    width: 100%;
+  }
+
+  .architect-badge {
+    width: 14rem;
+    font-size: 1.2rem;
+    padding: 1.5rem 0.7rem;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    line-height: 1.875rem;
+  }
+
+  .architect-badge span {
+    font-size: 2.8rem;
+    line-height: 2.375rem;
+  }
+
+  .fact-card-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sponsor-img-container {
+    gap: 2rem;
+  }
+}
+
+/* for screen sizes 576px and below */
+@media screen and (max-width: 576px) {
+  :root {
+    --section-bottom-margin: 5rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  h4 {
+    font-size: 1.4rem;
+    font-weight: 400;
+  }
+
+  /* this one is for nav item */
+  h5 {
+    font-size: 1rem;
+    font-weight: 500;
+  }
+
+  .container {
+    padding: 0 2rem;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 2rem;
+    padding-top: 1.4rem;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero-container {
+    padding-bottom: 1.5rem;
+  }
+
+  .fact-card-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .architect-badge {
+    width: 10rem;
+    font-size: 1rem;
+    line-height: normal;
+  }
+
+  .architect-badge span {
+    font-size: 1.8rem;
+    line-height: normal;
+  }
+}
